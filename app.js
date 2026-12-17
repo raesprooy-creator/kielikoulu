@@ -70,9 +70,9 @@
 
   async function init() {
     try {
-      LANGS = await (await fetch('content/languages.json', { cache: 'no-cache' })).json();
+      LANGS = await (await fetch('languages.json', { cache: 'no-cache' })).json();
       await Promise.all(LANGS.map(async l => {
-        const res = await fetch('content/' + l.file, { cache: 'no-cache' });
+        const res = await fetch(l.file, { cache: 'no-cache' });
         const deck = C.parseDeck(await res.text());
         deck.cards.forEach(c => { c.id = l.id + '|' + c.fi + '|' + c.target; });
         deck.sentences.forEach(s => { s.id = l.id + '|s|' + s.target; });

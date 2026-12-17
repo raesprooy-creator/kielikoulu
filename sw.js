@@ -1,7 +1,7 @@
 /* Verkko ensin, välimuisti varalle: sisältötiedostojen muutokset näkyvät heti, ja sovellus toimii myös ilman verkkoa. */
-const CACHE = 'kielikoulu-v1';
-const SHELL = ['./', 'index.html', 'css/style.css', 'js/core.js', 'js/app.js', 'manifest.webmanifest',
-  'content/languages.json'];
+const CACHE = 'kielikoulu-v2';
+const SHELL = ['./', 'index.html', 'style.css', 'core.js', 'app.js', 'manifest.webmanifest',
+  'languages.json'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).catch(() => {}));
