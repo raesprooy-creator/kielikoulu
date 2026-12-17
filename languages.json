@@ -1,0 +1,5 @@
+[
+  {"id":"saksa","name":"Saksa","flag":"🇩🇪","file":"saksa.md","tts":"de-DE","stt":"de-DE","chars":["ä","ö","ü","ß"],"articles":true,"targetName":"saksaksi"},
+  {"id":"englanti","name":"Englanti","flag":"🇬🇧","file":"englanti.md","tts":"en-GB","stt":"en-GB","chars":[],"articles":false,"targetName":"englanniksi"},
+  {"id":"italia","name":"Italia","flag":"🇮🇹","file":"italia.md","tts":"it-IT","stt":"it-IT","chars":["à","è","é","ì","ò","ù"],"articles":true,"targetName":"italiaksi"}
+]
